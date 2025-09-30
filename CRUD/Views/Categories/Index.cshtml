@@ -1,0 +1,29 @@
+﻿<!Doctype html>
+<html>
+<head>
+    <title></title>
+</head>
+<body class="bg-secondary-subtle">
+    <h1 class="text-center">All Categories</h1>
+    <table class="table text-center table-light">
+        <thead>
+            <th>#</th>
+            <th>Name</th>
+            <th>Actions</th>
+        </thead>
+        <tbody>
+            @foreach(var category in @Model)
+            {
+                <tr>
+                    <td >@category.Id</td>
+                    <td>@category.Name</td>
+                    <td>
+                        <a class=" text-white btn btn-success " href="/Categories/GetDetails/@category.Id">Details</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+
+    </table>
+</body>
+</html>
