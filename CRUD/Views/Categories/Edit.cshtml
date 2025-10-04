@@ -1,0 +1,37 @@
+﻿@model Category
+
+<!Doctype html>
+<html>
+<head>
+    <title></title>
+</head>
+<body class="bg-secondary-subtle">
+    <div class="d-flex justify-content-center align-items-center ">
+        <div class="w-50">
+            <h1 class="text-center mb-4">Update Category</h1>
+            <form class="border p-4 rounded shadow bg-light" method="post" action="/Categories/UpdateCategory">
+
+                <input hidden name="Id" value="@Model.Id">
+
+                <div class="mb-3">
+                    <label for="Name_L" class="form-label ">Name</label>
+                    <input type="text" class="form-control" id="Name_L" name="Name" value="@Model.Name">
+                    <span class="text-danger" asp-validation-for="Name"></span>
+                </div>
+                <div class="mb-3">
+                    <label for="description_L" class="form-label">Description</label>
+                    <textarea class="form-control" id="description_L" rows="3" name="Description">@Model.Description</textarea>
+                    <span class="text-danger" asp-validation-for="Description"></span>
+                </div>
+
+                <button type="submit" class="btn btn-outline-success w-100 ">Update</button>
+            </form>
+        </div>
+    </div>
+
+
+
+    <a class=" text-white btn btn-success " href="/Categories/Index"> <-- Go Back</a>
+
+</body>
+</html>

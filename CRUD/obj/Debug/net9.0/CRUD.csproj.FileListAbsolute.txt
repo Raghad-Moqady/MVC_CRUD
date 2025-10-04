@@ -229,3 +229,4 @@ C:\Users\LENOVO\Desktop\BackendNew2025_R12\MVC\CRUD\CRUD\obj\Debug\net9.0\refint
 C:\Users\LENOVO\Desktop\BackendNew2025_R12\MVC\CRUD\CRUD\obj\Debug\net9.0\CRUD.pdb
 C:\Users\LENOVO\Desktop\BackendNew2025_R12\MVC\CRUD\CRUD\obj\Debug\net9.0\CRUD.genruntimeconfig.cache
 C:\Users\LENOVO\Desktop\BackendNew2025_R12\MVC\CRUD\CRUD\obj\Debug\net9.0\ref\CRUD.dll
+C:\Users\LENOVO\Desktop\BackendNew2025_R12\MVC\CRUD\CRUD\obj\Debug\net9.0\CRUD.sourcelink.json

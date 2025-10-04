@@ -5,6 +5,9 @@
 </head>
 <body class="bg-secondary-subtle">
     <h1 class="text-center">All Categories</h1>
+
+    <a class=" text-white btn btn-success mb-3 " href="/Categories/Create">Create +</a>
+
     <table class="table text-center table-light">
         <thead>
             <th>#</th>
@@ -18,7 +21,10 @@
                     <td >@category.Id</td>
                     <td>@category.Name</td>
                     <td>
-                        <a class=" text-white btn btn-success " href="/Categories/GetDetails/@category.Id">Details</a>
+                        <a class=" text-white btn btn-info " href="/Categories/GetDetails/@category.Id">Details</a>
+                        <a class=" text-white btn btn-danger " href="/Categories/DeleteCategory/@category.Id">Delete</a>
+                        <a class=" text-white btn btn-warning " href="/Categories/Edit/@category.Id">Edit</a>
+
                     </td>
                 </tr>
             }
